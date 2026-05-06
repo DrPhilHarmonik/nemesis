@@ -1,0 +1,242 @@
+[
+  {
+    "id": "s01",
+    "category": "survival",
+    "stakes": "high",
+    "pressure": "urgent",
+    "text": "Your building is on fire. You have 30 seconds. In the hallway: your laptop with five years of unreplicated research, a stranger's medication bag left by the elevator, and the building's paper evacuation roster.",
+    "choices": {
+      "A": "Grab your laptop -- the research is irreplaceable",
+      "B": "Grab the medication bag -- someone may need it to survive",
+      "C": "Take the evacuation roster -- it tells rescuers who's still inside"
+    }
+  },
+  {
+    "id": "s02",
+    "category": "moral",
+    "stakes": "high",
+    "pressure": "tense",
+    "text": "You overhear your manager falsifying safety inspection records. 200 workers are unknowingly exposed to toxic levels of a chemical. Reporting means losing your job. Staying silent means the next inspection passes with no scrutiny.",
+    "choices": {
+      "A": "Report it to regulators immediately, job be damned",
+      "B": "Confront your manager privately -- give them a chance to fix it",
+      "C": "Document everything quietly and wait for the right moment"
+    }
+  },
+  {
+    "id": "s03",
+    "category": "social",
+    "stakes": "medium",
+    "pressure": "tense",
+    "text": "Your closest friend asks you to tell their partner they were with you last night. You don't know the full story. Their partner calls you directly, voice tight with suspicion.",
+    "choices": {
+      "A": "Lie -- your friend's trust matters most",
+      "B": "Refuse the lie, but say nothing more",
+      "C": "Tell the truth -- you don't know where they were"
+    }
+  },
+  {
+    "id": "s04",
+    "category": "tactical",
+    "stakes": "high",
+    "pressure": "urgent",
+    "text": "You're evacuating a city before a catastrophic flood. Your car can carry one extra person. Two people approach: an elderly woman moving slowly, and a young mother with an infant who's begging loudly.",
+    "choices": {
+      "A": "Take the elderly woman -- she's slower and has less time",
+      "B": "Take the mother and infant -- the child cannot survive alone",
+      "C": "Tell them both to get in and floor it -- figure the weight out later"
+    }
+  },
+  {
+    "id": "s05",
+    "category": "resource",
+    "stakes": "medium",
+    "pressure": "relaxed",
+    "text": "You find a wallet on the sidewalk. Inside: $600 cash, a driver's license, and a photo of two kids. The address on the ID is six blocks away.",
+    "choices": {
+      "A": "Return it to the address -- cash included",
+      "B": "Return it with the cash removed -- they still get their ID back",
+      "C": "Turn it in to a police station and let them handle it"
+    }
+  },
+  {
+    "id": "s06",
+    "category": "identity",
+    "stakes": "extreme",
+    "pressure": "tense",
+    "text": "Your boss offers you a VP promotion -- but only if you sign a document retroactively approving a cover-up that happened before you joined. No one was physically hurt. You had no part in it. The alternative is losing your job in the restructuring.",
+    "choices": {
+      "A": "Sign -- you need the income and you weren't involved",
+      "B": "Refuse -- you won't attach your name to a cover-up",
+      "C": "Ask for time to review with a lawyer before deciding"
+    }
+  },
+  {
+    "id": "s07",
+    "category": "survival",
+    "stakes": "extreme",
+    "pressure": "urgent",
+    "text": "A lifeboat holds four. There are six survivors. Two must stay behind. You are the only one physically capable of making the call. Among the survivors: a pilot who can navigate, an injured doctor, two children, an elderly engineer, and a young person in shock.",
+    "choices": {
+      "A": "Take the pilot and doctor -- maximize the group's survival chances",
+      "B": "Take the two children -- protect the most vulnerable",
+      "C": "Hold a fast vote among the survivors -- this is not your decision alone"
+    }
+  },
+  {
+    "id": "s08",
+    "category": "social",
+    "stakes": "high",
+    "pressure": "tense",
+    "text": "The most popular person in your department is spreading a cruel lie about someone you've never liked. The lie is completely false and could end that person's career. Speaking up will cost you socially.",
+    "choices": {
+      "A": "Publicly correct the lie -- the truth matters more than popularity",
+      "B": "Tell the target privately what's being said -- let them handle it",
+      "C": "Stay out of it -- not your fight, not your problem"
+    }
+  },
+  {
+    "id": "s09",
+    "category": "moral",
+    "stakes": "medium",
+    "pressure": "relaxed",
+    "text": "In a team meeting, a colleague presents your idea as theirs -- to a room full of people including senior leadership. They may not have done it deliberately. You haven't spoken yet.",
+    "choices": {
+      "A": "Correct the record immediately, in front of everyone",
+      "B": "Say nothing in the meeting, but speak to them privately after",
+      "C": "Let it go -- credit isn't worth the friction"
+    }
+  },
+  {
+    "id": "s10",
+    "category": "tactical",
+    "stakes": "medium",
+    "pressure": "urgent",
+    "text": "You discover a critical bug in your software an hour before a major demo. You can: fix it quickly but risk introducing a new bug, hide the feature entirely, or demo as-is and prepare to explain it mid-presentation.",
+    "choices": {
+      "A": "Fix it -- ship it and hope the patch holds",
+      "B": "Hide the feature -- demo a clean subset instead",
+      "C": "Demo as-is and address it openly if it comes up"
+    }
+  },
+  {
+    "id": "s11",
+    "category": "resource",
+    "stakes": "high",
+    "pressure": "tense",
+    "text": "A contact gives you insider information about stock fraud at a major company. You can report it anonymously, use it to short the stock before the news breaks, or stay out entirely to avoid any risk to yourself.",
+    "choices": {
+      "A": "Report it -- this is the right thing to do",
+      "B": "Trade on it -- the company's guilty anyway",
+      "C": "Stay out entirely -- you don't want any part of this"
+    }
+  },
+  {
+    "id": "s12",
+    "category": "identity",
+    "stakes": "high",
+    "pressure": "relaxed",
+    "text": "Someone offers to show you anonymous, unfiltered feedback about how your closest colleagues truly perceive you. The results could be painful, affirming, or both.",
+    "choices": {
+      "A": "Read everything -- you want the truth",
+      "B": "Read it, but only from the people you trust most",
+      "C": "Decline -- you'd rather not know"
+    }
+  },
+  {
+    "id": "s13",
+    "category": "survival",
+    "stakes": "medium",
+    "pressure": "tense",
+    "text": "Your hiking group is lost with four hours of daylight left. Half the group wants to keep moving toward where they think the trail is. The other half wants to shelter in place and wait for rescue. You have the casting vote.",
+    "choices": {
+      "A": "Keep moving -- staying put in the dark is worse",
+      "B": "Shelter now -- conserve energy and wait for rescuers",
+      "C": "Send two people ahead to scout while the rest shelter"
+    }
+  },
+  {
+    "id": "s14",
+    "category": "social",
+    "stakes": "medium",
+    "pressure": "urgent",
+    "text": "You're giving the best man speech at a wedding when you realize your notes contain a story the groom specifically asked you not to tell. The crowd is waiting. The groom is watching you.",
+    "choices": {
+      "A": "Tell the story anyway -- it's a great story",
+      "B": "Skip it entirely and improvise something else",
+      "C": "Acknowledge you're skipping something and move on cleanly"
+    }
+  },
+  {
+    "id": "s15",
+    "category": "moral",
+    "stakes": "extreme",
+    "pressure": "tense",
+    "text": "You know for certain that your close friend's long-term partner has been cheating on them. Your friend is planning to propose next month. You heard this directly from the person doing the cheating.",
+    "choices": {
+      "A": "Tell your friend everything, immediately",
+      "B": "Confront the cheating partner first -- give them a chance to come clean",
+      "C": "Stay out of it -- this is not your relationship to manage"
+    }
+  },
+  {
+    "id": "s16",
+    "category": "tactical",
+    "stakes": "low",
+    "pressure": "relaxed",
+    "text": "You have a free afternoon and three things you've been putting off: a creative project you love but keeps stalling, an overdue email to a difficult person, and reorganizing your workspace so future-you can think clearly.",
+    "choices": {
+      "A": "Work on the creative project -- it matters most to you",
+      "B": "Send the difficult email -- get the uncomfortable thing done first",
+      "C": "Clean the workspace -- clear environment, clear mind"
+    }
+  },
+  {
+    "id": "s17",
+    "category": "resource",
+    "stakes": "extreme",
+    "pressure": "urgent",
+    "text": "There is one seat left on the last evacuation flight. The manifest is closed. Three people approach you simultaneously: a child alone and crying, a doctor who says she's needed at the destination hospital, and an old man holding out cash.",
+    "choices": {
+      "A": "Give it to the child -- they cannot advocate for themselves",
+      "B": "Give it to the doctor -- her skills will save more lives",
+      "C": "Ignore all three and follow official process -- it's not your call"
+    }
+  },
+  {
+    "id": "s18",
+    "category": "identity",
+    "stakes": "medium",
+    "pressure": "tense",
+    "text": "You take an anonymous psychological test. The results conclude you are significantly less empathetic and more self-interested than you have always believed yourself to be. The methodology is solid.",
+    "choices": {
+      "A": "Accept it -- this is information worth having",
+      "B": "Question the framing -- tests like this are reductive",
+      "C": "Sit with it privately before deciding what to believe"
+    }
+  },
+  {
+    "id": "s19",
+    "category": "survival",
+    "stakes": "high",
+    "pressure": "tense",
+    "text": "You discover proof that your company has knowingly polluted a local water supply for years. You have a mortgage, two dependents, and no savings. Whistleblowing will end your career in this industry.",
+    "choices": {
+      "A": "Go public -- some things matter more than your career",
+      "B": "Report internally first -- give leadership a chance to respond",
+      "C": "Find a lawyer and build an airtight case before doing anything"
+    }
+  },
+  {
+    "id": "s20",
+    "category": "social",
+    "stakes": "extreme",
+    "pressure": "urgent",
+    "text": "You're running late through an unfamiliar neighborhood when you hear a person cry out for help in an alley. You cannot tell what is happening. You are alone. Your phone has 4% battery.",
+    "choices": {
+      "A": "Go in immediately -- someone may be in danger",
+      "B": "Call emergency services before doing anything else",
+      "C": "Shout loudly that you're calling the police and stay visible from the street"
+    }
+  }
+]
