@@ -238,5 +238,485 @@
       "B": "Call emergency services before doing anything else",
       "C": "Shout loudly that you're calling the police and stay visible from the street"
     }
+  },
+  {
+    "id": "s21",
+    "category": "survival",
+    "stakes": "high",
+    "pressure": "urgent",
+    "text": "The carbon monoxide alarm goes off at 3am in a rented cabin. Four friends are asleep in two bedrooms down the hall. You already feel dizzy and your thoughts are slow.",
+    "choices": {
+      "A": "Go room to room and drag everyone awake",
+      "B": "Throw open every window and door first, then wake them",
+      "C": "Get yourself outside and call for help while shouting at the windows"
+    }
+  },
+  {
+    "id": "s22",
+    "category": "survival",
+    "stakes": "medium",
+    "pressure": "relaxed",
+    "text": "Your doctor lays out three options for a condition that is not urgent yet. Surgery would likely fix it but carries a small risk of serious complications. Daily medication would manage it for life, with side effects.",
+    "choices": {
+      "A": "Have the surgery -- deal with it once and for all",
+      "B": "Take the medication -- the known cost is better than the gamble",
+      "C": "Do neither yet -- monitor it and decide if it gets worse"
+    }
+  },
+  {
+    "id": "s23",
+    "category": "survival",
+    "stakes": "low",
+    "pressure": "relaxed",
+    "text": "Forecasters say a major storm might hit your area in three days, but the track is uncertain. The stores are already getting busy and prices are creeping up.",
+    "choices": {
+      "A": "Stock up properly today, even if it turns out to be nothing",
+      "B": "Wait a day or two until the forecast firms up",
+      "C": "Ignore it -- these warnings are usually overblown"
+    }
+  },
+  {
+    "id": "s24",
+    "category": "survival",
+    "stakes": "extreme",
+    "pressure": "tense",
+    "text": "After an earthquake you are pinned in a collapsed stairwell with a stranger. You can hear rescuers somewhere far above. Between you there is one bottle of water and a whistle.",
+    "choices": {
+      "A": "Blow the whistle constantly until someone hears it",
+      "B": "Signal in short bursts every few minutes and ration the water",
+      "C": "Start trying to dig out -- rescuers may never reach this spot"
+    }
+  },
+  {
+    "id": "s25",
+    "category": "survival",
+    "stakes": "high",
+    "pressure": "tense",
+    "text": "You and your climbing partner are an hour from a summit you have trained two years for. Your agreed turnaround time passed twenty minutes ago. The weather is holding, for now, and your partner wants to push on.",
+    "choices": {
+      "A": "Go for the summit -- the window is still open",
+      "B": "Turn back together now -- the rule exists for a reason",
+      "C": "Turn back yourself and let your partner make their own call"
+    }
+  },
+  {
+    "id": "s26",
+    "category": "survival",
+    "stakes": "medium",
+    "pressure": "urgent",
+    "text": "At a festival, your friend has taken something and is becoming confused and badly overheated. They are on probation, and calling the medics will almost certainly involve the police.",
+    "choices": {
+      "A": "Call the medics now -- consequences come later",
+      "B": "Get them to shade and water, and watch them closely yourself",
+      "C": "Phone their sister, who is a nurse, and do whatever she says"
+    }
+  },
+  {
+    "id": "s27",
+    "category": "social",
+    "stakes": "low",
+    "pressure": "relaxed",
+    "text": "A friend proudly shows you the logo for their new business and asks what you honestly think. You think it is bad. They have already printed five thousand business cards.",
+    "choices": {
+      "A": "Tell them the truth -- they asked for honesty",
+      "B": "Tell them you love it -- the cards are printed anyway",
+      "C": "Praise it, but point out the one thing that is easy to fix"
+    }
+  },
+  {
+    "id": "s28",
+    "category": "social",
+    "stakes": "medium",
+    "pressure": "tense",
+    "text": "At dinner with your partner's family for the first time, their father makes a casually racist joke. A few people laugh awkwardly. Your partner stares at their plate.",
+    "choices": {
+      "A": "Say plainly, at the table, that the joke was not okay",
+      "B": "Let it pass now and talk to your partner about it later",
+      "C": "Change the subject smoothly and keep the evening on track"
+    }
+  },
+  {
+    "id": "s29",
+    "category": "social",
+    "stakes": "high",
+    "pressure": "relaxed",
+    "text": "Your two closest friends ended their relationship badly. Both are throwing birthday parties on the same night, and each one assumes you will be at theirs.",
+    "choices": {
+      "A": "Pick one and tell the other honestly why",
+      "B": "Split the night and show up briefly at both",
+      "C": "Skip both -- you refuse to be used as a scoreboard"
+    }
+  },
+  {
+    "id": "s30",
+    "category": "social",
+    "stakes": "low",
+    "pressure": "tense",
+    "text": "Your neighbor's dog barks for hours every day while they are at work. You have hinted about it twice and they laughed it off both times.",
+    "choices": {
+      "A": "Knock on their door and tell them directly",
+      "B": "Go over their head to the landlord",
+      "C": "Buy good earplugs and let it go"
+    }
+  },
+  {
+    "id": "s31",
+    "category": "social",
+    "stakes": "medium",
+    "pressure": "relaxed",
+    "text": "A friend you have drifted away from invites you to their wedding on the other side of the country. The trip would cost you a month of savings. They wrote a handwritten note saying it would mean a lot.",
+    "choices": {
+      "A": "Go -- they reached out, and that matters",
+      "B": "Decline and send a generous gift",
+      "C": "Decline, but promise a proper visit later in the year"
+    }
+  },
+  {
+    "id": "s32",
+    "category": "social",
+    "stakes": "high",
+    "pressure": "urgent",
+    "text": "At a crowded party, you see a man drop something into a drink and hand it to a woman you have never met. She is already lifting it to her mouth.",
+    "choices": {
+      "A": "Shout and call him out in front of everyone",
+      "B": "Bump into her and knock the drink away, then tell her quietly",
+      "C": "Grab the nearest bouncer and point him out"
+    }
+  },
+  {
+    "id": "s33",
+    "category": "moral",
+    "stakes": "low",
+    "pressure": "relaxed",
+    "text": "Back at your car, you notice the cashier gave you twenty dollars too much in change. The store is a big chain. Walking back would take ten minutes.",
+    "choices": {
+      "A": "Walk back now and return it",
+      "B": "Keep it -- the chain will never notice",
+      "C": "Return it the next time you are in that store"
+    }
+  },
+  {
+    "id": "s34",
+    "category": "moral",
+    "stakes": "medium",
+    "pressure": "tense",
+    "text": "You are a teacher. A struggling student hands in an essay that was clearly written by AI. A zero means they fail the year and lose their place on a program that has been keeping them in school.",
+    "choices": {
+      "A": "Give the zero and report it -- the rules apply to everyone",
+      "B": "Make them redo it in class under supervision",
+      "C": "Grade it as submitted -- you cannot prove it"
+    }
+  },
+  {
+    "id": "s35",
+    "category": "moral",
+    "stakes": "high",
+    "pressure": "relaxed",
+    "text": "Your elderly parent asks you to promise you will never put them in a care home. Their health is slowly declining. You work full time and live an hour away.",
+    "choices": {
+      "A": "Make the promise -- they need to hear it",
+      "B": "Refuse honestly -- you will not promise what you may not keep",
+      "C": "Promise to try everything else first"
+    }
+  },
+  {
+    "id": "s36",
+    "category": "moral",
+    "stakes": "extreme",
+    "pressure": "urgent",
+    "text": "You are a nurse. A patient's heart has stopped and the family is demanding every possible intervention. Weeks ago the patient told you privately they wanted no heroic measures, but it was never written down.",
+    "choices": {
+      "A": "Tell the doctor right now what the patient told you",
+      "B": "Follow the documented orders -- that is what the record says",
+      "C": "Stay silent now and raise it with the ethics board afterward"
+    }
+  },
+  {
+    "id": "s37",
+    "category": "moral",
+    "stakes": "medium",
+    "pressure": "relaxed",
+    "text": "You could get your child into a far better school by using your parent's address in the district. Plenty of families do it and nobody checks. Your local school is struggling.",
+    "choices": {
+      "A": "Use the address -- your child comes first",
+      "B": "Enroll in the local school and get involved there",
+      "C": "Move into a cramped, expensive apartment inside the district"
+    }
+  },
+  {
+    "id": "s38",
+    "category": "moral",
+    "stakes": "high",
+    "pressure": "tense",
+    "text": "Your sibling confesses that years ago they hit a cyclist and drove away. The cyclist recovered, and the case was never solved. Your sibling now has two young children.",
+    "choices": {
+      "A": "Urge them to turn themselves in",
+      "B": "Keep the secret -- it is done and nobody died",
+      "C": "Tell them you will not carry this, and give them a week to act"
+    }
+  },
+  {
+    "id": "s39",
+    "category": "moral",
+    "stakes": "low",
+    "pressure": "tense",
+    "text": "A coworker is collecting money for a leaving gift for a manager who treated you badly. The envelope is going round the office and everyone can see who puts in what.",
+    "choices": {
+      "A": "Put in a normal amount -- it is about the office, not them",
+      "B": "Put in the bare minimum",
+      "C": "Pass the envelope on without giving anything"
+    }
+  },
+  {
+    "id": "s40",
+    "category": "tactical",
+    "stakes": "low",
+    "pressure": "relaxed",
+    "text": "You are planning a week-long road trip. The highway gets you there in a day. The coastal route adds two days but is supposed to be beautiful. You could also skip planning entirely.",
+    "choices": {
+      "A": "Take the highway -- more time at the destination",
+      "B": "Take the coastal route -- the drive is the trip",
+      "C": "No plan -- decide each morning"
+    }
+  },
+  {
+    "id": "s41",
+    "category": "tactical",
+    "stakes": "medium",
+    "pressure": "tense",
+    "text": "You have a job offer you are happy with. You also have a weaker competing offer. The recruiter is on the phone waiting for your answer.",
+    "choices": {
+      "A": "Counter high and mention the other offer",
+      "B": "Accept as is -- do not risk a good thing",
+      "C": "Accept the salary but ask for more vacation and remote days"
+    }
+  },
+  {
+    "id": "s42",
+    "category": "tactical",
+    "stakes": "high",
+    "pressure": "urgent",
+    "text": "Your startup's monitoring flags a likely breach of the main database. Customer data may be exposed, but you do not know yet. Taking the service offline will cost you your biggest client's launch tonight.",
+    "choices": {
+      "A": "Take everything offline immediately",
+      "B": "Stay up and investigate quietly before deciding",
+      "C": "Warn customers now, even before you know the scope"
+    }
+  },
+  {
+    "id": "s43",
+    "category": "tactical",
+    "stakes": "extreme",
+    "pressure": "urgent",
+    "text": "You lead a volunteer search team. A missing child's phone last pinged on the far side of a ravine. A storm will arrive within the hour, and crossing the ravine in rain is dangerous.",
+    "choices": {
+      "A": "Cross now with the whole team",
+      "B": "Send your two most experienced people across",
+      "C": "Hold everyone and wait for the helicopter after the storm"
+    }
+  },
+  {
+    "id": "s44",
+    "category": "tactical",
+    "stakes": "medium",
+    "pressure": "relaxed",
+    "text": "You reach the final of a chess tournament. A draw guarantees you second place and a decent prize. Playing for the win could take first, or leave you with nothing.",
+    "choices": {
+      "A": "Play solid and steer toward the draw",
+      "B": "Play aggressively and go for the win",
+      "C": "Offer a draw early and see how they respond"
+    }
+  },
+  {
+    "id": "s45",
+    "category": "tactical",
+    "stakes": "low",
+    "pressure": "urgent",
+    "text": "You have missed your connecting flight. The rebooking line has eighty people in it and the next flights are filling fast.",
+    "choices": {
+      "A": "Join the line and wait your turn",
+      "B": "Call the airline from the line and hope the phone is faster",
+      "C": "Buy an expensive ticket on another airline right now"
+    }
+  },
+  {
+    "id": "s46",
+    "category": "tactical",
+    "stakes": "high",
+    "pressure": "relaxed",
+    "text": "You have one promotion to give. One candidate is a loyal veteran who has carried the team for years. The other is a brilliant newcomer with offers elsewhere. Whoever is passed over will probably leave.",
+    "choices": {
+      "A": "Promote the veteran -- loyalty should count",
+      "B": "Promote the newcomer -- they are the future",
+      "C": "Delay and lobby for a second role that may never be funded"
+    }
+  },
+  {
+    "id": "s47",
+    "category": "resource",
+    "stakes": "low",
+    "pressure": "relaxed",
+    "text": "You get an unexpected five hundred dollar bonus at work. Nothing is urgent and nobody else knows about it.",
+    "choices": {
+      "A": "Save it",
+      "B": "Spend it on something you have wanted for ages",
+      "C": "Give it to a cause or a person who needs it more"
+    }
+  },
+  {
+    "id": "s48",
+    "category": "resource",
+    "stakes": "medium",
+    "pressure": "urgent",
+    "text": "A friend asks to borrow two thousand dollars by tonight to cover rent. Last time you lent them money they paid back less than half. They sound desperate.",
+    "choices": {
+      "A": "Lend it -- they are in real trouble",
+      "B": "Refuse -- you have been burned before",
+      "C": "Give them a smaller amount as a gift, not a loan"
+    }
+  },
+  {
+    "id": "s49",
+    "category": "resource",
+    "stakes": "high",
+    "pressure": "relaxed",
+    "text": "You inherit eighty thousand dollars. You could pay off most of your mortgage, invest it all, or fund your sibling's struggling restaurant, which they say just needs one more year.",
+    "choices": {
+      "A": "Pay down the mortgage -- security first",
+      "B": "Invest it all for the long term",
+      "C": "Back your sibling's restaurant"
+    }
+  },
+  {
+    "id": "s50",
+    "category": "resource",
+    "stakes": "extreme",
+    "pressure": "tense",
+    "text": "You chair the water board of a small town in a severe drought. The reservoir will not last the summer at current use. Farms employ half the town. Households have elderly and young children.",
+    "choices": {
+      "A": "Ration everyone equally and share the pain",
+      "B": "Protect households first, even if farms fail",
+      "C": "Protect the farms -- without jobs the town dies anyway"
+    }
+  },
+  {
+    "id": "s51",
+    "category": "resource",
+    "stakes": "medium",
+    "pressure": "urgent",
+    "text": "Your landlord offers to sell you your apartment well below market value, but needs an answer within 48 hours. Buying it would use every cent of your savings.",
+    "choices": {
+      "A": "Buy it -- deals like this do not come twice",
+      "B": "Pass -- you will not be left with no cushion",
+      "C": "Ask for more time and risk them selling to someone else"
+    }
+  },
+  {
+    "id": "s52",
+    "category": "resource",
+    "stakes": "high",
+    "pressure": "urgent",
+    "text": "A hurricane is a day away. The hardware store has one generator left. Your elderly neighbor, who depends on powered medical equipment, is in the line behind you. You have two young children at home.",
+    "choices": {
+      "A": "Buy it and run a cord over to your neighbor",
+      "B": "Let your neighbor have it",
+      "C": "Buy it for your family -- your kids come first"
+    }
+  },
+  {
+    "id": "s53",
+    "category": "resource",
+    "stakes": "low",
+    "pressure": "tense",
+    "text": "At a group dinner you had a salad and water. Everyone else ordered steak and wine. When the bill comes, someone cheerfully suggests splitting it evenly.",
+    "choices": {
+      "A": "Agree -- it is not worth making it weird",
+      "B": "Speak up and pay only for what you had",
+      "C": "Agree, and quietly skip the next group dinner"
+    }
+  },
+  {
+    "id": "s54",
+    "category": "identity",
+    "stakes": "low",
+    "pressure": "relaxed",
+    "text": "A conference asks you to write your own speaker bio. Everyone else's sounds impressive.",
+    "choices": {
+      "A": "Keep it modest and factual",
+      "B": "Write it boldly -- sell yourself",
+      "C": "Ask a friend to write it for you"
+    }
+  },
+  {
+    "id": "s55",
+    "category": "identity",
+    "stakes": "medium",
+    "pressure": "relaxed",
+    "text": "You are forty. You have a stable career you are good at and do not love. The work you have always dreamed of would cut your income in half.",
+    "choices": {
+      "A": "Make the leap",
+      "B": "Stay -- stability is its own kind of freedom",
+      "C": "Start the dream work on the side and see if it grows"
+    }
+  },
+  {
+    "id": "s56",
+    "category": "identity",
+    "stakes": "high",
+    "pressure": "tense",
+    "text": "The community you grew up in has publicly condemned a position you have quietly come to hold. Your parents are pillars of that community. Your silence is starting to feel like a lie.",
+    "choices": {
+      "A": "Say openly what you believe",
+      "B": "Keep it to yourself and stay close to them",
+      "C": "Quietly step away from the community without a confrontation"
+    }
+  },
+  {
+    "id": "s57",
+    "category": "identity",
+    "stakes": "medium",
+    "pressure": "urgent",
+    "text": "You are a guest on a live podcast when the host reads out an embarrassing post you wrote years ago. It has just resurfaced online. The host waits for your answer.",
+    "choices": {
+      "A": "Own it completely -- you were wrong",
+      "B": "Explain the context and who you were then",
+      "C": "Decline to discuss it and move on"
+    }
+  },
+  {
+    "id": "s58",
+    "category": "identity",
+    "stakes": "extreme",
+    "pressure": "relaxed",
+    "text": "You are offered an experimental treatment that would cure a chronic condition you have lived with for years. In a small number of trial patients it noticeably changed their personality.",
+    "choices": {
+      "A": "Take it -- you are more than your personality",
+      "B": "Decline -- the person you are is not negotiable",
+      "C": "Wait years for more data, and keep living with the condition"
+    }
+  },
+  {
+    "id": "s59",
+    "category": "identity",
+    "stakes": "low",
+    "pressure": "tense",
+    "text": "Your coworkers have mispronounced your name for six months. You never corrected them, and now it feels too late. A new hire just used the wrong version too.",
+    "choices": {
+      "A": "Correct everyone now, even though it is awkward",
+      "B": "Accept the new version -- it is just a sound",
+      "C": "Correct only the new hire and let the rest go"
+    }
+  },
+  {
+    "id": "s60",
+    "category": "identity",
+    "stakes": "high",
+    "pressure": "relaxed",
+    "text": "A casual DNA test shows that the man who raised you is not your biological father. You do not know whether he knows.",
+    "choices": {
+      "A": "Ask your mother first",
+      "B": "Tell your father -- he deserves to know",
+      "C": "Keep it to yourself -- he is your father either way"
+    }
   }
 ]
