@@ -114,6 +114,18 @@ class PlayerProfileTests(unittest.TestCase):
         profile.end_run(14, player_won=True)
         self.assertEqual(profile.data["wins"], 2)
 
+    def test_record_keeps_choice_text_when_given(self):
+        profile = self.make_profile()
+        profile.record("social", "medium", "tense", "C", None, False, choice_text="Stay out of it")
+        profile.record("social", "medium", "tense", "A", None, False)
+        reloaded = PlayerProfile(data_dir=profile._data_dir)
+        self.assertEqual(reloaded.data["history"][0]["choice_text"], "Stay out of it")
+        self.assertNotIn("choice_text", reloaded.data["history"][1])
+
+    def test_oracle_context_does_not_quote_option_letters(self):
+        profile = self.make_profile()
+        self.seed_history(profile)
+        self.assertNotIn("option", profile.oracle_context().lower())
 
 if __name__ == "__main__":
     unittest.main()

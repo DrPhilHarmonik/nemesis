@@ -7,6 +7,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder
 
+from game_state import ORACLE_WIN_THRESH
+
 BASE_DIR = Path.home() / ".nemesis"
 DATA_DIR = BASE_DIR  # default profile lives directly in BASE_DIR
 
@@ -33,7 +35,7 @@ class PlayerProfile:
         if self._pfile.exists():
             data = json.loads(self._pfile.read_text())
             data.setdefault("wins", 0)
-            data.setdefault("win_threshold", 0.75)
+            data.setdefault("win_threshold", ORACLE_WIN_THRESH)
             data.setdefault("psychological_profile", "")
             data.setdefault("last_run_scenarios", [])
             return data
@@ -44,7 +46,7 @@ class PlayerProfile:
             "history": [],
             "best_survival": 0,
             "wins": 0,
-            "win_threshold": 0.75,
+            "win_threshold": ORACLE_WIN_THRESH,
             "psychological_profile": "",
             "last_run_scenarios": [],
         }
@@ -148,11 +150,15 @@ class PlayerProfile:
 
     # ── recording ─────────────────────────────────────────────────────────────
 
-    def record(self, category, stakes, pressure, choice, oracle_pred, was_hit):
-        self.data["history"].append({
+    def record(self, category, stakes, pressure, choice, oracle_pred, was_hit, choice_text=None):
+        entry = {
             "category": category, "stakes": stakes, "pressure": pressure,
             "choice": choice, "oracle_pred": oracle_pred, "hit": was_hit,
-        })
+        }
+        # Canonical letters mean nothing to the player, so keep what they actually picked
+        if choice_text:
+            entry["choice_text"] = choice_text
+        self.data["history"].append(entry)
         self.data["total"] += 1
         if was_hit:
             self.data["oracle_hits"] += 1
@@ -248,8 +254,7 @@ class PlayerProfile:
             f"Total decisions analyzed: {self.data['total']}. "
             f"Oracle read rate: {self.overall_accuracy():.0%} overall, "
             f"{self.recent_accuracy():.0%} recent. "
-            f"Most predictable domains: {weak_str}. "
-            f"Subject defaults to {self.dominant_choice()}."
+            f"Most predictable domains: {weak_str}."
         )
 
     def reaction_context(self, category: str) -> str:

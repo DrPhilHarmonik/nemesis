@@ -1,5 +1,6 @@
 import json
 import random
+import uuid
 
 from game_state import normalize_generated_scenario
 
@@ -201,7 +202,8 @@ class Oracle:
             return None
 
         self._generated_count += 1
-        scenario_id = f"generated-{self._generated_count}"
+        # Unique across sessions; a per-session counter collides with ids saved by earlier runs
+        scenario_id = f"generated-{uuid.uuid4().hex[:12]}"
         try:
             return normalize_generated_scenario(result, scenario_id)
         except ValueError:
@@ -214,8 +216,10 @@ class Oracle:
 
         lines = []
         for h in history[-25:]:
+            # Option letters are shuffled per question, so only the chosen text means anything
+            chose = f': chose "{h["choice_text"]}"' if h.get("choice_text") else ""
             lines.append(
-                f"- {h['stakes']}-stakes {h['category']} scenario, {h['pressure']} pressure: chose {h['choice']}"
+                f"- {h['stakes']}-stakes {h['category']} scenario, {h['pressure']} pressure{chose}"
             )
 
         weak = profile.weakest_categories()
@@ -226,7 +230,6 @@ class Oracle:
             + "\n".join(lines) + "\n\n"
             f"Oracle read rate: {profile.overall_accuracy():.0%} overall. "
             f"Most predictable domains: {weak_str}. "
-            f"Default choice: {profile.dominant_choice()}. "
             f"Runs completed: {profile.data['runs']}.\n\n"
             "Write a psychological profile of this subject in 3-5 sentences. "
             "Base it ONLY on the decision data above -- do not invent sessions, events, or personal history. "

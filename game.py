@@ -5,11 +5,12 @@ Each run it studies your decisions. Each run it gets closer.
 """
 
 import argparse
-import random
 import shutil
 import sys
 
-from game_state import ORACLE_WIN_RECENT, WIN_QUESTIONS, load_base_scenarios, pick_scenario
+from pathlib import Path
+
+from game_state import ORACLE_WIN_RECENT, WIN_QUESTIONS, load_base_scenarios, pick_scenario, shuffle_choices
 from oracle import Oracle
 from profiler import BASE_DIR, DATA_DIR, PlayerProfile
 from ui import console, oracle_speak, render_profile, render_reveal, render_scenario, render_scoreboard, render_status
@@ -46,7 +47,8 @@ def run_game(data_dir: Path | None = None):
 
     global _profile_ref, _used_ids_ref
     base_scenarios = load_base_scenarios()
-    used_ids: set[str] = profile.last_run_scenario_ids()
+    last_run_ids = profile.last_run_scenario_ids()
+    used_ids: set[str] = set()  # this run only, so the saved list never accumulates
     _profile_ref = profile
     _used_ids_ref = used_ids
     survival_score = 0
@@ -55,7 +57,7 @@ def run_game(data_dir: Path | None = None):
 
     for q_num in range(1, WIN_QUESTIONS + 1):
         scenario = pick_scenario(base_scenarios, used_ids, profile, q_num, oracle,
-                                 recent_texts=recent_texts)
+                                 recent_texts=recent_texts, avoid_ids=last_run_ids)
         used_ids.add(scenario["id"])
         profile.save_run_scenarios(used_ids)
         recent_texts.append(scenario["text"])
@@ -66,17 +68,9 @@ def run_game(data_dir: Path | None = None):
         stakes = scenario["stakes"]
         pressure = scenario["pressure"]
 
-        # Shuffle display order so the Oracle learns moral tendencies, not letter habits.
-        canonical_keys = list(scenario["choices"].keys())       # ["A", "B", "C"]
-        display_keys   = canonical_keys.copy()
-        random.shuffle(display_keys)
-        # display_map[display_letter] = canonical_letter
-        display_map = {display_keys[i]: canonical_keys[i] for i in range(len(canonical_keys))}
-        shuffled_scenario = dict(scenario)
-        shuffled_scenario["choices"] = {
-            display_keys[i]: scenario["choices"][canonical_keys[i]]
-            for i in range(len(canonical_keys))
-        }
+        # Shuffle option order so the Oracle learns moral tendencies, not letter or position habits.
+        shuffled_scenario, display_map = shuffle_choices(scenario)
+        canon_to_display = {v: k for k, v in display_map.items()}
 
         oracle_pred, confidence = profile.predict(category, stakes, pressure)
 
@@ -85,8 +79,6 @@ def run_game(data_dir: Path | None = None):
         render_scenario(shuffled_scenario)
 
         if oracle_pred and confidence > 0:
-            # Translate canonical prediction to display letter for the confidence bar
-            canon_to_display = {v: k for k, v in display_map.items()}
             display_pred = canon_to_display.get(oracle_pred, oracle_pred)
             bar_len = 12
             filled = int(bar_len * confidence)
@@ -103,13 +95,17 @@ def run_game(data_dir: Path | None = None):
         # Map the player's display choice back to canonical before recording
         canonical_choice = display_map[display_choice]
         was_hit = oracle_pred is not None and canonical_choice == oracle_pred
-        if not was_hit:
+        # Survival only counts a prediction the player actually beat
+        if oracle_pred is not None and not was_hit:
             survival_score += 1
 
-        profile.record(category, stakes, pressure, canonical_choice, oracle_pred, was_hit)
+        profile.record(category, stakes, pressure, canonical_choice, oracle_pred, was_hit,
+                       choice_text=scenario["choices"][canonical_choice])
 
         render_reveal(display_choice, display_pred, was_hit, confidence)
-        oracle_speak(oracle.reaction(was_hit, profile, category, canonical_choice, oracle_pred))
+        # The Oracle talks to the player, so it must use the letters they saw, not canonical ones
+        spoken_pred = canon_to_display.get(oracle_pred) if oracle_pred else None
+        oracle_speak(oracle.reaction(was_hit, profile, category, display_choice, spoken_pred))
 
         run_qs = len(profile.data["history"]) - run_start_idx
         if run_qs >= ORACLE_WIN_RECENT:

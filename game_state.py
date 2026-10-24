@@ -67,8 +67,30 @@ def load_base_scenarios(path: Path = SCENARIOS_FILE) -> list[dict]:
     return [validate_scenario(scenario) for scenario in scenarios]
 
 
+def shuffle_choices(scenario: dict, rng=random) -> tuple[dict, dict]:
+    """
+    Shuffle which option text sits behind each letter, keeping the letters in A/B/C order
+    on screen. Returns (display_scenario, display_map) where
+    display_map[display_letter] = canonical_letter.
+    """
+    canonical = list(VALID_CHOICES)
+    rng.shuffle(canonical)
+    display_map = dict(zip(VALID_CHOICES, canonical))
+    shuffled = dict(scenario)
+    shuffled["choices"] = {
+        letter: scenario["choices"][display_map[letter]] for letter in VALID_CHOICES
+    }
+    return shuffled, display_map
+
+
 def pick_scenario(base: list[dict], used_ids: set[str], profile, q_num: int, oracle,
-                  recent_texts: list[str] | None = None) -> dict:
+                  recent_texts: list[str] | None = None,
+                  avoid_ids: set[str] | None = None) -> dict:
+    """
+    `used_ids` are scenarios already shown this run and are never repeated while any remain.
+    `avoid_ids` (usually last run's scenarios) are skipped only while fresh ones exist.
+    """
+    avoid_ids = avoid_ids or set()
     has_prior_history = len(profile.data["history"]) >= 6
     gen_start = 2 if has_prior_history else 5
     gen_rate  = 0.75 if has_prior_history else 0.55
@@ -78,7 +100,9 @@ def pick_scenario(base: list[dict], used_ids: set[str], profile, q_num: int, ora
         if generated and generated["id"] not in used_ids:
             return generated
 
-    available = [scenario for scenario in base if scenario["id"] not in used_ids]
+    available = [s for s in base if s["id"] not in used_ids and s["id"] not in avoid_ids]
+    if not available:
+        available = [s for s in base if s["id"] not in used_ids]
     if not available:
         available = base
     return random.choice(available)
